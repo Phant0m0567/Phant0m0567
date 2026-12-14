@@ -26,5 +26,3 @@ I primarily code in Vue + TypeScript, but I like React, Tailwind, and HTML aswel
 ![](https://github.com/Phant0m0567/stats/blob/generated/overview.svg#gh-light-mode-only)
 ![](https://github.com/Phant0m0567/stats/blob/generated/languages.svg#gh-dark-mode-only)
 ![](https://github.com/Phant0m0567/stats/blob/generated/languages.svg#gh-light-mode-only)
-
-[Created by `jstrieb/github-stats`.](https://github.com/jstrieb/github-stats)
