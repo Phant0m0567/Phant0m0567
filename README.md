@@ -26,3 +26,15 @@ I primarily code in Vue + TypeScript, but I like React, Tailwind, and HTML aswel
 ![](https://github.com/Phant0m0567/stats/blob/generated/overview.svg#gh-light-mode-only)
 ![](https://github.com/Phant0m0567/stats/blob/generated/languages.svg#gh-dark-mode-only)
 ![](https://github.com/Phant0m0567/stats/blob/generated/languages.svg#gh-light-mode-only)
+
+<!-- If you are looking to skid/steal these for your own profile, they were made with jstrieb/github-stats -->
+
+## Things I've Done/Made
+Here are some things I have made or worked on.
+
+- Porting Discord to WASM
+- Porting How to Fish to WASM
+- Contributed to Vale/Singularity
+- Own [Aurelium](https://discord.gg/37nnvVupRY) and Aurelium V2
+- ChromeOS rebuilt in react (never fully finished)
+- And alot of other things i was too lazy to put in here.
