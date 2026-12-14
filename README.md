@@ -33,6 +33,8 @@ I primarily code in Vue + TypeScript, but I like React, Tailwind, and HTML aswel
 Here are some things I have made or worked on.
 
 - Porting Discord to WASM
+- Solace (Linux Distro)
+- Helios (Cloud Gaming Site)
 - Porting How to Fish to WASM
 - Contributed to Vale/Singularity
 - Own [Aurelium](https://discord.gg/37nnvVupRY) and Aurelium V2
