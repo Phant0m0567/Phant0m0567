@@ -18,4 +18,4 @@
 
 Hello! I'm Phant0m, I primarily work in the UBG (unblocked games) community, and have probably at some point in time contributed to one of your favorite proxy/gaming sites.
 
-I primarily code in Vue + TypeScript, but I like React, Tailwind, and HTML aswell.
+I primarily code in Vue + TypeScript, but I like React, Tailwind, and HTML aswell. I like porting stuff to web through WebAssembly (wasm), currently trying to port Discord to WASM and would love some help ;).
