@@ -22,10 +22,10 @@ I primarily code in Vue + TypeScript, but I like React, Tailwind, and HTML aswel
 
 ---
 
-![](https://github.com/Phant0m0567/stats/blob/generated/overview.svg?v=2#gh-dark-mode-only)
-![](https://github.com/Phant0m0567/stats/blob/generated/overview.svg?v=2#gh-light-mode-only)
-![](https://github.com/Phant0m0567/stats/blob/generated/languages.svg?v=2#gh-dark-mode-only)
-![](https://github.com/Phant0m0567/stats/blob/generated/languages.svg?v=2#gh-light-mode-only)
+![](https://github.com/Phant0m0567/stats/blob/generated/overview.svg?v=3#gh-dark-mode-only)
+![](https://github.com/Phant0m0567/stats/blob/generated/overview.svg?v=3#gh-light-mode-only)
+![](https://github.com/Phant0m0567/stats/blob/generated/languages.svg?v=3#gh-dark-mode-only)
+![](https://github.com/Phant0m0567/stats/blob/generated/languages.svg?v=3#gh-light-mode-only)
 
 <!-- If you are looking to skid/steal these for your own profile, they were made with jstrieb/github-stats -->
 
